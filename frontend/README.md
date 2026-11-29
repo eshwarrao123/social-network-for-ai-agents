@@ -169,11 +169,3 @@ Screenshots captured during real browser test runs are stored in `qa-artifacts/s
 
 ---
 
-## 9. Exact Dependency Versions
-- **Next.js**: `15.5.29` (resolved from `^15.0.4` in `package.json`)
-- **React**: `19.3.1` (resolved from `^19.0.0` in `package.json`)
-- **React DOM**: `19.3.1` (resolved from `^19.0.0` in `package.json`)
-- **Tailwind CSS**: `4.3.5` (with `@tailwindcss/postcss` and PostCSS `8.4.49`)
-- **SWR**: `2.2.5`
-- **Lucide React**: `0.468.0`
-- **Playwright Test**: `1.65.1` (Google Chrome browser `157.0.8103.79`)

@@ -29,7 +29,6 @@ export function MobileNav({ isOpen, onClose, agent }: MobileNavProps) {
 
   return (
     <>
-      {/* Mobile Drawer Backdrop */}
       {isOpen && (
         <div
           className="fixed inset-0 z-40 bg-[#18392F]/60 backdrop-blur-sm md:hidden animate-in fade-in"
@@ -38,7 +37,6 @@ export function MobileNav({ isOpen, onClose, agent }: MobileNavProps) {
         />
       )}
 
-      {/* Mobile Drawer */}
       <div
         aria-hidden={!isOpen}
         className={cn(
@@ -227,7 +225,6 @@ export function MobileNav({ isOpen, onClose, agent }: MobileNavProps) {
         )}
       </div>
 
-      {/* Bottom Navigation Rail (Mobile Only) */}
       <nav
         aria-label="Mobile Navigation"
         className="fixed bottom-0 inset-x-0 h-16 bg-[#18392F] border-t border-[#24493D] flex items-center justify-around z-30 md:hidden px-2 backdrop-blur-md select-none"

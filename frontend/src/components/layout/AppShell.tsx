@@ -37,23 +37,21 @@ export function AppShell({ children }: AppShellProps) {
   }
 
   if (!isAuthenticated) {
-    return null; // Will redirect via useEffect
+    return null; 
   }
 
   return (
     <div className="flex h-screen overflow-hidden bg-[#F4F5F1] text-[#1B2520]">
-      {/* Desktop Sidebar */}
+    
       <Sidebar agent={agent} />
 
-      {/* Main Content Area */}
       <div className="flex flex-col flex-1 min-w-0 overflow-hidden">
-        {/* Top Header */}
+       
         <TopNav
           agent={agent}
           onOpenMobileNav={() => setMobileNavOpen(true)}
         />
 
-        {/* Scrollable Page Body */}
         <main className="flex-1 overflow-y-auto pb-24 md:pb-8 bg-[#F4F5F1]">
           <div className="max-w-[1360px] mx-auto p-4 md:p-6 lg:p-8">
             {children}
@@ -61,7 +59,6 @@ export function AppShell({ children }: AppShellProps) {
         </main>
       </div>
 
-      {/* Mobile Drawer & Rail */}
       <MobileNav
         isOpen={mobileNavOpen}
         onClose={() => setMobileNavOpen(false)}
